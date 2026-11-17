@@ -10,14 +10,15 @@
 <ScrollView
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:fillViewport="true">
-
+    android:fillViewport="true"
+    >
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="@dimen/fragment_padding">
-    </LinearLayout>
+        android:padding="@dimen/fragment_padding"
+        android:layout_marginTop="@dimen/FRGMarginTop"
+       >
     <androidx.cardview.widget.CardView
         android:id="@+id/CRV_FRGAddProductImage"
         android:layout_width="match_parent"
@@ -114,90 +115,76 @@
         android:layout_marginBottom="16dp"
         android:scrollbars="vertical"
         />
-    <LinearLayout
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="horizontal"
-        >
-    <com.google.android.material.chip.Chip
-        android:id="@+id/CHP_FRGAddProduct_Varon"
-        style="@style/Widget.MaterialComponents.Chip.Choice"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginEnd="@dimen/chip_margin_end"
-        android:text="@string/category_men"
-        android:textSize="16sp"
-        />
-        <com.google.android.material.chip.Chip
-            android:id="@+id/CHP_FRGAddProduct_Women"
-            style="@style/Widget.MaterialComponents.Chip.Choice"
-            android:layout_width="wrap_content"
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/CHG_FRGAddProduct_Category"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginEnd="@dimen/chip_margin_end"
-            android:text="@string/category_Women"
-            android:textSize="16sp"
-            />
-
-</LinearLayout>
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        >
-        <com.google.android.material.chip.Chip
-            android:id="@+id/CHP_FRGAddProduct_Children"
-            style="@style/Widget.MaterialComponents.Chip.Choice"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginEnd="@dimen/chip_margin_end"
-            android:text="@string/category_children"
-            android:textSize="16sp"
-            />
-        <com.google.android.material.chip.Chip
-            android:id="@+id/CHP_FRGAddProduct_Baby"
-            style="@style/Widget.MaterialComponents.Chip.Choice"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginEnd="@dimen/chip_margin_end"
-            android:text="@string/category_baby"
-            android:textSize="16sp"
-            />
-
-    </LinearLayout>
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        >
-        <com.google.android.material.chip.Chip
-            android:id="@+id/CHP_FRGAddProduct_Shoes"
-            style="@style/Widget.MaterialComponents.Chip.Choice"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginEnd="@dimen/chip_margin_end"
-            android:text="@string/category_shoes"
-            android:textSize="16sp"
-            />
-        <com.google.android.material.chip.Chip
-            android:id="@+id/CHP_FRGAddProduct_Accessories"
-            style="@style/Widget.MaterialComponents.Chip.Choice"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginEnd="@dimen/chip_margin_end"
-            android:text="@string/category_accessories"
-            android:textSize="16sp"
-            />
-        <com.google.android.material.chip.Chip
-            android:id="@+id/CHP_FRGAddProduct_Other"
-            style="@style/Widget.MaterialComponents.Chip.Choice"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginEnd="@dimen/chip_margin_end"
-            android:text="@string/category_other"
-            android:textSize="16sp"
-            />
-
-    </LinearLayout>
+            app:singleSelection="true"
+            >
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/CHP_FRGAddProduct_Men"
+                            style="@style/Widget.MaterialComponents.Chip.Choice"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="@dimen/chip_margin_end"
+                            android:text="@string/category_men"
+                            android:textSize="16sp"
+                            />
+                            <com.google.android.material.chip.Chip
+                                android:id="@+id/CHP_FRGAddProduct_Women"
+                                style="@style/Widget.MaterialComponents.Chip.Choice"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginEnd="@dimen/chip_margin_end"
+                                android:text="@string/category_Women"
+                                android:textSize="16sp"
+                                />
+                            <com.google.android.material.chip.Chip
+                                android:id="@+id/CHP_FRGAddProduct_Children"
+                                style="@style/Widget.MaterialComponents.Chip.Choice"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginEnd="@dimen/chip_margin_end"
+                                android:text="@string/category_children"
+                                android:textSize="16sp"
+                                />
+                            <com.google.android.material.chip.Chip
+                                android:id="@+id/CHP_FRGAddProduct_Baby"
+                                style="@style/Widget.MaterialComponents.Chip.Choice"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginEnd="@dimen/chip_margin_end"
+                                android:text="@string/category_baby"
+                                android:textSize="16sp"
+                                />
+                            <com.google.android.material.chip.Chip
+                                android:id="@+id/CHP_FRGAddProduct_Shoes"
+                                style="@style/Widget.MaterialComponents.Chip.Choice"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginEnd="@dimen/chip_margin_end"
+                                android:text="@string/category_shoes"
+                                android:textSize="16sp"
+                                />
+                            <com.google.android.material.chip.Chip
+                                android:id="@+id/CHP_FRGAddProduct_Accessories"
+                                style="@style/Widget.MaterialComponents.Chip.Choice"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginEnd="@dimen/chip_margin_end"
+                                android:text="@string/category_accessories"
+                                android:textSize="16sp"
+                                />
+                            <com.google.android.material.chip.Chip
+                                android:id="@+id/CHP_FRGAddProduct_Other"
+                                style="@style/Widget.MaterialComponents.Chip.Choice"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginEnd="@dimen/chip_margin_end"
+                                android:text="@string/category_other"
+                                android:textSize="16sp"
+                                />
+        </com.google.android.material.chip.ChipGroup>
     <com.google.android.material.chip.ChipGroup
         android:id="@+id/CHG_FRGAddProduct_Availability"
         android:layout_width="match_parent"
@@ -222,6 +209,7 @@
             android:text="@string/availabilily_not_available"
             android:textSize="16sp"
             />
+    </com.google.android.material.chip.ChipGroup>
         <Button
             android:id="@+id/BTN_FRGAddProduct"
             android:layout_width="match_parent"
@@ -229,10 +217,13 @@
             android:text="@string/FRGAddProduct_BTNAddProduct"
             android:textSize="@dimen/FRGButtonTextSize"
             android:textStyle="bold"
-            android:layout_marginHorizontal="16sp"
+            android:layout_marginBottom="@dimen/FRGMarginTop"
+            android:layout_marginTop="@dimen/item_marginStart"
             />
-
-    </com.google.android.material.chip.ChipGroup>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/FRGMarginTop"
+            />
 </LinearLayout>
     </ScrollView>
     </LinearLayout>
