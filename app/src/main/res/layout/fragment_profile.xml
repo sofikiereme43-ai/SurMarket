@@ -22,10 +22,10 @@
             app:cardCornerRadius="100dp"
             >
             <ImageView
-                android:id="@+id/IMG_FRGProfile_Profile"
+                android:id="@+id/IMG_FRGProfile_Image"
                 android:layout_width="@dimen/cardview_image_height_profile"
                 android:layout_height="@dimen/cardview_image_height_profile"
-                android:contentDescription="@string/product_image"
+                android:contentDescription="Imagen del Producto"
                 android:src="@drawable/ic_profile"
 
                 />
